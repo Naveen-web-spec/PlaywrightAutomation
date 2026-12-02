@@ -1,0 +1,3 @@
+[     411ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://rahulshettyacademy.com/client/#/auth/login:0
+[   10841ms] [ERROR] Failed to load resource: the server responded with a status of 400 (Bad Request) @ https://rahulshettyacademy.com/api/ecom/auth/login:0
+[   27855ms] [ERROR] Failed to load resource: the server responded with a status of 400 (Bad Request) @ https://rahulshettyacademy.com/api/ecom/auth/login:0

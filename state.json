@@ -1,0 +1,46 @@
+{
+  "cookies": [
+    {
+      "name": "AUTH_SESSION_ID",
+      "value": "bVR6b21Majd6c0MwSnBNTWV4eHNWdVF3LktFT1RDV2xTR2pkenczS0hhOGpFRkJTb3pLZ3FiTEZNZVg3Rk56X25PX2hLQk5hNU03VkVfbGV1RFU3RktYNlRmcVo4VUdILWJid1hUenlGYjFLOGdR.hub-10397",
+      "domain": "localhost",
+      "path": "/keycloak/realms/slchub/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "KC_AUTH_SESSION_HASH",
+      "value": "6Uc4XUaB1d+iGVbnOeHHWcHaAd8GWBnIY2to7JPAvhNzIz5fGnm5cQG69rrZJNrz",
+      "domain": "localhost",
+      "path": "/keycloak/realms/slchub/",
+      "expires": 1791537567.44001,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "KEYCLOAK_IDENTITY",
+      "value": "eyJhbGciOiJIUzUxMiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICIwOGIzOTJlMi04YzVjLTQyMmEtYmI4Yy0xOTU4NjdiZjk3Y2QifQ.eyJleHAiOjE3OTE1NzM1MDcsImlhdCI6MTc5MTUzNzUwNywianRpIjoiNzgwNDE5MTgtNzM5MS1iNmUxLTU4Y2EtZmM1NzhkMmRlMDhhIiwiaXNzIjoiaHR0cDovL2xvY2FsaG9zdDo5MDkwL2tleWNsb2FrL3JlYWxtcy9zbGNodWIiLCJzdWIiOiJjNzAyODQxZi0xODk4LTQyMDEtYjlhOS1kMzRiZDcyZTQwN2IiLCJ0eXAiOiJTZXJpYWxpemVkLUlEIiwic2lkIjoibVR6b21Majd6c0MwSnBNTWV4eHNWdVF3Iiwic3RhdGVfY2hlY2tlciI6ImdtRTdLRlJtcHN2MG85NWlMbWNtMkQ1bEtXOHN4dGJhb1diUVVGd2syeXcifQ.G1ruCStWmFfBpIPktOzt-TNi2SIg7bDbMViJmgyN1XLIIzv_sVuePlQ1GeJGPr2gT5fqLCqe05XZqktNZoXm2w",
+      "domain": "localhost",
+      "path": "/keycloak/realms/slchub/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "KEYCLOAK_SESSION",
+      "value": "6Uc4XUaB1d-iGVbnOeHHWcHaAd8GWBnIY2to7JPAvhNzIz5fGnm5cQG69rrZJNrz",
+      "domain": "localhost",
+      "path": "/keycloak/realms/slchub/",
+      "expires": 1791573507.741089,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": []
+} []
+}

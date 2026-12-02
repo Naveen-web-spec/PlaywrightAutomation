@@ -1,0 +1,117 @@
+- generic [ref=e264]:
+  - navigation [ref=e266]:
+    - generic [ref=e268]:
+      - link "Automation Automation Practice":
+        - /url: ""
+        - generic [ref=e269] [cursor=pointer]:
+          - heading "Automation" [level=3] [ref=e270]
+          - paragraph [ref=e271]: Automation Practice
+    - text: 
+    - link "🎯 I'll help you prepare for your next QA job — Explore the QA Career Accelerator." [ref=e272] [cursor=pointer]:
+      - /url: https://rahulshettyacademy.com/qa-career-accelerator-job-ready
+    - list [ref=e273]:
+      - listitem [ref=e274] [cursor=pointer]:
+        - button " HOME" [ref=e275]:
+          - generic [ref=e276]: 
+          - text: HOME
+      - listitem
+      - listitem [ref=e277] [cursor=pointer]:
+        - button " ORDERS" [ref=e278]:
+          - generic [ref=e279]: 
+          - text: ORDERS
+      - listitem [ref=e280] [cursor=pointer]:
+        - button " Cart 1" [ref=e281]:
+          - generic [ref=e282]: 
+          - text: Cart
+          - generic [ref=e283]: "1"
+      - listitem [ref=e284] [cursor=pointer]:
+        - button "Sign Out" [ref=e285]:
+          - generic [aria-hidden] [ref=e286]: 
+          - text: Sign Out
+  - generic [ref=e289]:
+    - generic [ref=e293]:
+      - generic [ref=e294]: ZARA COAT 3
+      - generic [ref=e295]: $ 11500
+      - generic [ref=e296]: "Quantity: 1"
+      - list [ref=e298]:
+        - listitem [ref=e299]: Apple phone
+    - generic [ref=e302]:
+      - generic [ref=e303]: Payment Method
+      - generic [ref=e304]:
+        - generic [ref=e305] [cursor=pointer]: Credit Card
+        - generic [ref=e306] [cursor=pointer]: Paypal
+        - generic [ref=e307] [cursor=pointer]: SEPA
+        - generic [ref=e308] [cursor=pointer]: Invoice
+      - generic [ref=e309]:
+        - generic [ref=e310]:
+          - generic [ref=e311]: Personal Information
+          - generic [ref=e313]:
+            - generic [ref=e315]:
+              - generic [ref=e316]: Credit Card Number
+              - textbox [ref=e317]: 4542 9931 9292 2293
+            - generic [ref=e318]:
+              - generic [ref=e319]:
+                - generic [ref=e320]: Expiry Date
+                - combobox [ref=e321]:
+                  - option "01" [selected]
+                  - option "02"
+                  - option "03"
+                  - option "04"
+                  - option "05"
+                  - option "06"
+                  - option "07"
+                  - option "08"
+                  - option "09"
+                  - option "10"
+                  - option "11"
+                  - option "12"
+                - combobox [ref=e322]:
+                  - option "01"
+                  - option "02"
+                  - option "03"
+                  - option "04"
+                  - option "05"
+                  - option "06"
+                  - option "07"
+                  - option "08"
+                  - option "09"
+                  - option "10"
+                  - option "11"
+                  - option "12"
+                  - option "13"
+                  - option "14"
+                  - option "15"
+                  - option "16" [selected]
+                  - option "17"
+                  - option "18"
+                  - option "19"
+                  - option "20"
+                  - option "21"
+                  - option "22"
+                  - option "23"
+                  - option "24"
+                  - option "25"
+                  - option "26"
+                  - option "27"
+                  - option "28"
+                  - option "29"
+                  - option "30"
+                  - option "31"
+              - generic [ref=e323]:
+                - generic [ref=e324]: CVV Code ?
+                - textbox [ref=e325]
+            - generic [ref=e327]:
+              - generic [ref=e328]: Name on Card
+              - textbox [ref=e329]
+            - generic [ref=e330]:
+              - generic [ref=e331]:
+                - generic [ref=e332]: Apply Coupon
+                - textbox [ref=e333]
+              - button "Apply Coupon" [ref=e336] [cursor=pointer]
+        - generic [ref=e337]:
+          - generic [ref=e338]: Shipping Information
+          - generic [ref=e340]:
+            - generic [ref=e341]: test6991@gmail.com
+            - textbox [ref=e342]: test6991@gmail.com
+            - textbox "Select Country" [ref=e345]: India
+            - generic [ref=e346]: Place Order

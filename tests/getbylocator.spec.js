@@ -1,5 +1,7 @@
 const {test, expect} = require('@playwright/test');
 const { TIMEOUT } = require('node:dns');
+const { describe } = require('node:test');
+
 
 test('Account creation', async ({ page }) => {
   await page.goto('https://rahulshettyacademy.com/angularpractice/');
@@ -47,6 +49,8 @@ test('Excersie', async ({page })=>{
   await expect(page.getByText('Thankyou for the order.')).toBeVisible()
 })
 
+test.describe('Run in serial', ()=>{
+  test.describe.configure({mode:'serial'})
 test('codegen created test', async ({ page }) => {
   await page.goto('https://rahulshettyacademy.com/angularpractice/');
   await page.getByRole('link', { name: 'Home' }).click();
@@ -64,3 +68,8 @@ test('codegen created test', async ({ page }) => {
   await expect(page.locator('app-checkout')).toContainText('× Success! Thank you! Your order will be delivered in next few weeks :-).');
 });
 
+test("Hello" ,async ({page}) =>{
+  await page.goto('https://rahulshettyacademy.com/angularpractice/');
+})
+
+})
